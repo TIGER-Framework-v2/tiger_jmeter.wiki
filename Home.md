@@ -1,6 +1,6 @@
 Welcome to the tiger_jmeter wiki!
 
-|   | 90%  | median  | error  |  95% |
+|   | 90%  | median  | error%  |  95% |
 |---|---|---|---|---|
 | /results  | 50  |  20 |  20 | 2  |
 |  /users/data |  30 | 10  |  15 | 0  |
@@ -9,9 +9,9 @@ Welcome to the tiger_jmeter wiki!
 
 | KPI  |   |  
 |---|---|
-| /results  | error=4  |  
-| /users/data  | median=7 error=2  |  
-|  /contacts | 90%=90 median=20  error=5  | 
+| /results  | error%=4  |  
+| /users/data  | median=7 error%=2  |  
+|  /contacts | 90%=90 median=20  error%=5  | 
 
 
 
