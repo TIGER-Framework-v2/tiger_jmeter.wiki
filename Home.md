@@ -18,6 +18,6 @@ Welcome to the tiger_jmeter wiki!
 @red_threshold_violations_count = 4 (1 1 1 1)
 
 
-Total_count = transaction_count(/results,/contcts...) * checks_count(**Number of red trasholds checks/defined KPIs**)   ( 3*4 )
+Total_count = checks_count(**Number of red trasholds checks/defined KPIs**)   ( 6 )
 
-error_perc = (red_threshold_violations_count / Total_count) * 100    (4/12 *100)
+error_perc = (red_threshold_violations_count / Total_count) * 100    (4/6 *100)
