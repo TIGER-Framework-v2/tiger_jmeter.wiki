@@ -19,6 +19,6 @@ Welcome to the tiger_jmeter wiki!
 @red_threshold_violations_count = 4 (1 1 1 1)
 
 
-Total_count = checks_count (**Number of defined KPIs**)   ( 6 )
+Total_count = checks_count -------  **Number of defined KPIs**   ( 6 )
 
 error_perc = (red_threshold_violations_count / Total_count) * 100    (4/6 *100)
