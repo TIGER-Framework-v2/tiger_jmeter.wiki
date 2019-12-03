@@ -12,7 +12,7 @@ Welcome to the tiger_jmeter wiki!
 | /results  | error%=4  |  
 | /users/data  | median=7 error%=2  |  
 |  /contacts | 90%=90 median=20  error%=5  | 
-| .*| median=20 |
+
 
 
 
